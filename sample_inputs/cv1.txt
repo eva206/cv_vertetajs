@@ -1,0 +1,27 @@
+Vārds: Jānis Bērziņš Amats: Datu Zinātnes konsultants
+
+Darba Pieredze:
+
+Datu Inženieris (Data Engineer), TechSolutions SIA (4 gadi, pilna slodze).
+
+Galvenie pienākumi: ETL cauruļvadu izstrāde, izmantojot Python un Pandas. Datu modeļu izveide PostgreSQL un MySQL datu bāzēs.
+
+Sasniegumi: Izveidoja automatizētu datu uztveršanas sistēmu no API, samazinot manuālo darbu par 30%.
+
+Junior BI Analītiķis, FinCorp AS (2 gadi, pilna slodze).
+
+Galvenie pienākumi: Datu sagatavošana un vizualizācija, izmantojot Power BI un Excel. SQL vaicājumu rakstīšana atskaitēm.
+
+Prasmes:
+
+Programmāšanas Valodas: Python (Advanced), SQL (Advanced), R (Basic).
+
+Datu Bāzes: PostgreSQL, MySQL, MongoDB.
+
+Mākoņplatformas: Zina AWS S3 (izmantots pamata glabāšanai). Pieredze ar Google Cloud Platform (GCP) DataProc. AWS Redshift (Nav praktiskas pieredzes, tikai teorētiska izpratne).
+
+Rīki/Metodes: Apache Spark (2 gadu praktiskā pieredze ETL cauruļvados), Power BI, Agile/Scrum (regulārs dalībnieks).
+
+Izglītība:
+
+Bakalaura grāds, Informācijas Tehnoloģijas, Rīgas Tehniskā Universitāte.

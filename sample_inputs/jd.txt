@@ -1,0 +1,23 @@
+Lieliski! Šeit ir Darba Apraksts (JD) un Kandidāta CV dati, kas atbilst jūsu pieprasītajam formātam un manai specializācijai, lai es varētu veikt atbilstības novērtējumu.
+
+DARBA APRAKSTS (JD):
+
+Amats: Vecākais Datu Inženieris (Senior Data Engineer)
+
+Nodaļa: Biznesa Inteliģences (BI) / Datu platforma
+
+Galvenās Prasības (Obligātas):
+
+1.Pieredze: Vismaz 5 gadu tieša pieredze kā Datu Inženierim.
+
+2.Platformas: Dziļas zināšanas un praktiska pieredze ar AWS Redshift un AWS S3.
+
+3.Programmēšana: Izcilas spējas ar Python (īpaši datu manipulācijām, piemēram, Pandas) un SQL (gan transakciju, gan analītiskais SQL).
+
+4.Datu Pārvietošana/ETL: Pieredze ar Apache Spark vai līdzvērtīgu lielo datu rīku. Pieredze ar reāllaika straumēšanas (streaming) tehnoloģijām (piemēram, Kafka) ir ļoti liels pluss.
+
+5.BI/Vizualizācija: Pieredze ar BI rīkiem (vēlams Tableau vai Power BI).
+
+6.Metodoloģija: Spēcīga izpratne par Agile/Scrum un DataOps praksēm.
+
+7.Izglītība: Bakalaura grāds Datorzinātnēs, IT, vai līdzvērtīgā jomā.

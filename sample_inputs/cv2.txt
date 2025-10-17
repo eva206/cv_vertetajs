@@ -1,0 +1,27 @@
+Vārds: Māris Ozoliņš Amats: Datu Arhitekts
+
+Darba Pieredze:
+
+Vecākais Datu Inženieris (Senior Data Engineer), Global Data Inc. (6 gadi, pilna slodze).
+
+Galvenie pienākumi: Atbildība par uzņēmuma ETL/ELT cauruļvadiem mākonī. Pilnīga datu platformas pārvaldība AWS, izmantojot AWS Redshift kā galveno datu noliktavu (Data Warehouse) un AWS S3 datu ezeram (Data Lake).
+
+Sasniegumi: Migrēja lokālo datu noliktavu uz AWS Redshift, samazinot izmaksas par 25% un palielinot vaicājumu ātrumu par 40%.
+
+Programmatūras Izstrādātājs, Startup X (2 gadi, pilna slodze).
+
+Galvenie pienākumi: Back-end izstrāde ar Java un PostgreSQL.
+
+Prasmes:
+
+Programmāšanas Valodas: Python (izcili, īpaši Boto3 un Pandas), SQL (eksperts), Java (Intermediate).
+
+Lielo Datu Rīki: Apache Spark (5 gadu intensīva pieredze), Kafka (2 gadu pieredze reāllaika straumēšanā).
+
+Mākoņplatformas: AWS (Redshift, S3, Glue, EMR) - Dziļas zināšanas un sertifikācija.
+
+BI/Metodoloģijas: Tableau (Power-user līmenis), Agile/Scrum, DataOps prakšu ieviešana.
+
+Izglītība:
+
+Maģistra grāds, Datorzinātnes, Latvijas Universitāte.

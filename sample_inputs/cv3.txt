@@ -1,0 +1,29 @@
+Vārds: Anna Liepa Amats: BI Analītiķe
+
+Darba Pieredze:
+
+Vecākā BI Analītiķe, Finance & Tech Ltd. (3 gadi, pilna slodze).
+
+Galvenie pienākumi: Izveidoja un uzturēja atskaites, izmantojot Power BI. Izstrādāja sarežģītus SQL vaicājumus (T-SQL) datu sagatavošanai.
+
+Sasniegumi: Optimizēja 50+ atskaites, uzlabojot datu ielādes laiku vidēji par 35%.
+
+Datu Analītiķe, Retail Insights (2 gadi, pilna slodze).
+
+Galvenie pienākumi: Datu tīrīšana un analīze, izmantojot R valodu un Excel.
+
+Prasmes:
+
+Programmāšanas Valodas: SQL (eksperts), Python (pamata līmenis datu tīrīšanai), R (Advanced).
+
+Datu Bāzes: MS SQL Server, Oracle.
+
+Lielo Datu Rīki: Nav praktiskas pieredzes ar Spark vai citām lielo datu tehnoloģijām.
+
+Mākoņplatformas: Vispārīga izpratne par datu mākoņrisinājumiem, bet nav pieredzes ar AWS vai Redshift.
+
+BI/Metodoloģijas: Power BI (eksperts), Tableau (Basic), Agile/Scrum (aktīva lietošana).
+
+Izglītība:
+
+Bakalaura grāds, Ekonomika un Finanses, Rīgas Ekonomikas Augstskola (SSE Riga).
